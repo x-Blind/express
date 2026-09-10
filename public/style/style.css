@@ -1,0 +1,380 @@
+/*===========navbar================*/
+.navbar{
+    border:2px solid red;
+    background-color: hsl(0, 0%, 20%);
+    height:100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.navbar *{
+    text-decoration: none;
+    color: white;
+}
+.ul{
+    border:2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    list-style:  none;
+    font-size: 1.5rem;
+    margin: 0px;
+    padding:0px;
+    width:100vw;
+}
+
+.ul >li{
+    border: 2px solid hsl(0, 0%, 0%);
+    border-radius: 30px;
+    width:175px;
+    height:40px;
+    text-align: center;
+    align-content: center;
+}
+.lastchild {
+    position: relative;
+}
+
+.ul-products{
+    list-style:  none;
+    border:2px solid red;
+    display: flex;
+    flex-direction: column;
+    padding:0px;
+    visibility: hidden;
+    cursor: pointer;
+    position: absolute; 
+    width:100%;
+    margin-top: 10px;
+}
+.lastchild:hover .ul-products{
+
+    visibility: visible;
+}
+
+/*===========HOME================*/
+
+.home-body{
+    background-color:hsl(0, 0%, 0%);
+    text-align: center;
+    margin:0px ;
+}
+
+.home-greeting{
+    border: 2px red solid;
+    background-color: hsl(0, 0%, 10%);
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+
+
+.home-products-container{
+    border: 10px solid black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: hsl(0, 0%, 0%);
+    padding:20px;
+    justify-items: center;
+
+}
+.home-product {
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height:460px;
+    width:350px;
+    padding:20px;
+    margin-bottom: 30px;
+}
+.home-img{
+    height: 300px;
+    width:250px;
+}
+.home-p {
+    font-size: 2rem;
+    margin: .5rem;
+}
+.home-p sup{
+    font-size: 1rem;
+}
+.home-button{
+    border-radius: 20px;
+    font-size: 1.5rem;
+    width:fit-content;
+    padding:10px;
+    cursor:pointer;
+}
+
+/*===========Register================*/
+.register-body{
+    border: 1PX red solid;
+    background-color: hsl(0, 0%, 00%);
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+.register-greeting{
+    border: 1px red solid;
+    background-color: hsl(0, 0%, 10%);
+    text-align:center;
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+
+.register-form{
+    border:1px solid red;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 500px;
+    font-size: 2rem;
+
+}
+.register-form input{
+    width: 350px;
+    height: 40px;
+    font-size: 2rem;
+}
+.register-form button{
+    border-radius: 25px;
+    width:150px;
+    height: 70px;
+    font-size: 2rem;
+    cursor: pointer;
+}
+/*===========Login================*/
+.login-body{
+    border: 1PX red solid;
+    background-color: hsl(0, 0%, 00%);
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+.login-greeting{
+    border: 1px red solid;
+    background-color: hsl(0, 0%, 10%);
+    text-align:center;
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+.login-form{
+    border:1px solid red;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 500px;
+    font-size: 2rem;
+}
+.login-form input{
+    width: 350px;
+    height: 40px;
+    font-size: 2rem;
+}
+.login-form button{
+    border-radius: 25px;
+    width:150px;
+    height: 70px;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.login-resetpassword{
+    text-decoration: none;
+    color:white;
+}
+
+/*=================RESET PASSWORD================*/
+.reset-body{
+    border: 1PX red solid;
+    background-color: hsl(0, 0%, 00%);
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+.reset-greeting{
+    border: 1px red solid;
+    background-color: hsl(0, 0%, 10%);
+    text-align:center;
+    align-content: center;
+    color: white;
+    height: 100px;
+    margin: 0px;
+}
+.reset-form{
+    border:1px solid red;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    height: 300px;
+    font-size: 2rem;
+}
+.reset-form input{
+    width: 350px;
+    height: 40px;
+    font-size: 2rem;
+}
+.reset-form button{
+    border-radius: 25px;
+    width:250px;
+    height: 70px;
+    font-size: 2rem;
+    cursor: pointer;
+}
+/*===========PRODUCTS================*/
+.products-container{
+    border: 10px solid black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: hsl(0, 0%, 0%);
+    padding:10px;
+    justify-items: center;
+
+}
+.products-product {
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height:360px;
+    width:250px;
+    padding:5px;
+    margin: 7.5px 5px;
+}
+.products-img{
+    height: 300px;
+    width:220px;
+}
+.products-p {
+    color:black;
+    font-size: 1rem;
+    margin: 0.5rem;
+}
+
+.products-button{
+    border-radius: 10px;
+    font-size: 1rem;
+    width:fit-content;
+    padding:5px;
+    cursor:pointer;
+}
+/*===========ADMIN PRODUCTS================*/
+.adminProducts-body{
+    border: 1px red solid;
+    background-color: hsl(0, 0%, 00%);
+    align-content: center;
+    color: white;
+    margin: 0px;
+
+}
+/* ⬅️ Form container (the .forms div) */
+.forms {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+
+.adminAdd-form,
+.adminUpdate-form {
+    display: flex;
+    flex-wrap: wrap;  /* ⬅️ Allows items to wrap to the next row */
+    gap: 10px;
+    border: 1px red solid;
+    background-color: hsl(0, 0%, 10%);
+    width: 48%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.adminAdd-form label,
+.adminUpdate-form label {
+    flex: 1 1 calc(50% - 10px);  /* ⬅️ Each label takes 50% width */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: white;
+}
+
+/* ⬅️ Make "Product Info" span both columns */
+.adminAdd-form label:first-child,
+.adminUpdate-form label:first-child {
+    flex: 1 1 100%;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ⬅️ Make buttons span both columns */
+.adminAdd-form button,
+.adminUpdate-form button {
+    flex: 1 1 100%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.adminAdd-form button:hover,
+.adminUpdate-form button:hover {
+    opacity: 0.9;
+}
+/* END OF FORMS */
+.adminProducts-container{
+    border: 10px solid black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: hsl(0, 0%, 0%);
+    padding:10px;
+    justify-items: center;
+
+}
+.adminProducts-product {
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 450px;
+    width:300px;
+    margin: 7.5px 5px;
+}
+.adminProducts-img{
+    height: 300px;
+    width:220px;
+}
+.adminProducts-p {
+    color:black;
+    font-size: 1rem;
+    margin: .5rem;
+}
+
+.admin-btns{
+    border-radius: 10px;
+    font-size: 1rem;
+    width:fit-content;
+    padding:5px;
+    cursor:pointer;
+}
+

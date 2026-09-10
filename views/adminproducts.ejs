@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN PRODUCT</title>
+    <link rel="stylesheet" href="/style/style.css" >
+</head>
+<body class="adminProducts-body">
+            <!-- ADD PRODUCT FORM -->
+    <div class="forms">
+        <div class="adminAdd-form">
+            <label>Product Info</label>
+            <label>Name:
+                <input id="name" name="name" type="text" value="CREA">
+            </label>
+            <label>Description:
+                <input id="description" name="description" type="text" value="EVERY">
+            </label>
+            <label>Price:
+                <input id="price" name="price" type="number" value="100">
+            </label>
+            <label>Image:
+                <input id="image" name="image" type="text">
+            </label>
+            <label>stock:
+                <input id="stock" name="stock" type="number" value="100">
+            </label>
+            <label>Category:
+                <input id="category" name="category" type="text" value="powder">
+            </label>
+            <label>Weight:
+                <input id="weight" name="weight" type="number" value="300">
+            </label>
+            <label>Weight Unit:
+                <input id="weightUnit" name="weightUnit" type="text" value="g">
+            </label>
+                    <button type="button" onclick="addProduct()">ADD PRODUCT</button>
+        </div>
+        <!-- UPDATE PRODUCT FORM -->
+        <div class="adminUpdate-form">
+            <label>Product Info</label>
+            <label>Id:
+                <input id="updateId" name="updateId" type="text">
+            </label>
+            <label>Name:
+                <input id="updateName" name="updateName" type="text">
+            </label>
+            <label>Description:
+                <input id="updateDescription" name="updateDescription" type="text">
+            </label>
+            <label>Price:
+                <input id="updatePrice" name="updatePrice" type="number">
+            </label>
+            <label>Image:
+                <input id="updateImage" name="updateImage" type="text">
+            </label>
+            <label>stock:
+                <input id="updateStock" name="updateStock" type="number">
+            </label>
+            <label>Category:
+                <input id="updateCategory" name="updateCategory" type="text">
+            </label>
+            <label>Weight:
+                <input id="updateWeight" name="updateWeight" type="number">
+            </label>
+            <label>Weight Unit:
+                <input id="updateWeightUnit" name="updateWeightUnit" type="text">
+            </label>
+                    <button type="button" onclick="updateProduct(event)">UPDATE PRODUCT</button>
+        </div>
+    </div>
+    <!--ADMIN PRODUCTS CONTAINER--->
+        <div class="adminProducts-container">
+            <% for(product of products ){ %>
+            <div class="adminProducts-product">
+                <img class="adminProducts-img" src="<%=product.imageUrl%>" >
+                <p class="adminProducts-p"> <%=product.name%></p>
+                <p class="adminProducts-p"> <%=product.price%> <sup>EGP</sup></p>
+                <div class="admin-btns">
+                    <button class="delete-btn" type="button" onclick="deleteProduct(<%=product.id%>)">Delete</button> 
+                    <button class="addToCart-btn">Add To Cart</button>
+                </div>
+            </div>
+            <% } %>
+        </div>
+<script src="/js/index.js"></script>
+</body>
+</html>

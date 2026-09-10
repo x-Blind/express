@@ -1,0 +1,20 @@
+<nav class="navbar">
+    <ul class="ul">
+        <li><a href="home">HOME</a></li>
+        <li class="lastchild"><a href="products">Products</a>
+            <ul class="ul-products">
+                <li><a href="protein">Protein</a></li>
+                <li><a href="powder">Powder</a></li>
+                <li><a href="capsules">Capsules</a></li>
+            </ul>
+        </li>
+            <% if(loggedin){ %>
+                <li><a href="logout">LOG OUT </a></li>
+            <% } else { %>
+            <li><a href="register">REGISTER</a></li>
+            <li><a href="login">LOG IN</a></li>
+            <% } %>
+        </ul>
+</nav>
+
+

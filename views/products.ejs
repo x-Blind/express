@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="/style/style.css" >
+</head>
+<body class="products-body">
+        <%- include('partials/header') %>
+
+        <div class="products-container">
+        <% for(product of products ){ %>
+            <div class="products-product">
+            <img class="products-img" src="<%=product.imageUrl%>" >
+            <p class="products-p"> <%=product.name%></p>
+            <p class="products-p"> <%=product.price%> <sup>EGP</sup></p>
+            <button class="products-button">Add To Cart</button>
+        </div>
+        <% } %>
+
+
+           
+    </div>
+<script src="/js/index.js"></script>
+
+</body>
+</html>
